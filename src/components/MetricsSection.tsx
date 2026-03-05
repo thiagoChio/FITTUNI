@@ -2,10 +2,13 @@ import { motion } from "framer-motion";
 import { ArrowRight, Ruler, Dumbbell } from "lucide-react";
 import { useState, useMemo } from "react";
 
-const MetricsSection = () => {
+interface MetricsSectionProps {
+  onComplete: () => void;
+}
+
+const MetricsSection = ({ onComplete }: MetricsSectionProps) => {
   const [height, setHeight] = useState(181);
   const [weight, setWeight] = useState(64);
-  const [submitted, setSubmitted] = useState(false);
 
   const bmi = useMemo(() => {
     const h = height / 100;
@@ -149,13 +152,13 @@ const MetricsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
-          onClick={() => setSubmitted(true)}
+          onClick={onComplete}
           className="relative group w-full"
         >
           <div className="absolute -inset-1 bg-primary/20 rounded-lg blur-md animate-pulse-neon" />
           <div className="relative flex items-center justify-center gap-3 w-full py-4 bg-primary/10 border border-primary/50 rounded-lg font-gaming text-sm text-primary tracking-wider hover:bg-primary/20 transition-all">
-            {submitted ? "PERFIL ANALISADO ✓" : "ANALISAR MEU PERFIL"}
-            {!submitted && <ArrowRight className="w-4 h-4" />}
+            ANALISAR MEU PERFIL
+            <ArrowRight className="w-4 h-4" />
           </div>
         </motion.button>
 

@@ -66,7 +66,7 @@ const TerminalSection = ({ onComplete }: TerminalSectionProps) => {
           <div className="w-3 h-3 rounded-full bg-destructive/80" />
           <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
           <div className="w-3 h-3 rounded-full bg-primary/80" />
-          <span className="ml-2 font-terminal text-xs text-muted-foreground"><span className="ml-2 font-terminal text-xs text-muted-foreground">fituni_terminal_v2.0</span></span>
+          <span className="ml-2 font-terminal text-xs text-muted-foreground">fituni_terminal_v2.0</span>
         </div>
 
         {/* Terminal body */}
