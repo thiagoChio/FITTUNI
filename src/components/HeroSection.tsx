@@ -26,10 +26,10 @@ const HeroSection = ({ onStart }: HeroSectionProps) => {
           className="relative"
         >
           <div className="font-gaming text-6xl md:text-8xl font-black tracking-wider neon-text">
-            NEX<span className="relative">
-              U
+            FitU<span className="relative">
+              n
               <span className="absolute -inset-2 bg-primary/10 blur-xl rounded-full" />
-            </span>S
+            </span>i
           </div>
           <div className="absolute -inset-8 bg-primary/5 blur-3xl rounded-full animate-glow-pulse" />
         </motion.div>

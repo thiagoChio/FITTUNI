@@ -30,7 +30,7 @@ const Index = () => {
           animate={{ opacity: 1, y: 0 }}
           className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-4 py-3 bg-background/80 backdrop-blur-md border-b border-border"
         >
-          <div className="font-gaming text-sm neon-text tracking-wider">NEXUS</div>
+          <div className="font-gaming text-sm neon-text tracking-wider"><div className="font-gaming text-sm neon-text tracking-wider">FitUni</div></div>
           <div className="flex items-center gap-2">
             <div className="w-1.5 h-1.5 rounded-full bg-primary animate-glow-pulse" />
             <span className="font-terminal text-[10px] text-muted-foreground">ONLINE</span>

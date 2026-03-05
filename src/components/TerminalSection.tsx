@@ -41,7 +41,7 @@ const TerminalSection = ({ onComplete }: TerminalSectionProps) => {
         animate={{ opacity: 1 }}
         className="flex items-center gap-3 mb-8"
       >
-        <div className="font-gaming text-xl neon-text tracking-wider">NEXUS</div>
+        <div className="font-gaming text-xl neon-text tracking-wider">FitUni</div>
         <div className="w-2 h-2 rounded-full bg-primary animate-glow-pulse" />
       </motion.div>
 
@@ -66,7 +66,7 @@ const TerminalSection = ({ onComplete }: TerminalSectionProps) => {
           <div className="w-3 h-3 rounded-full bg-destructive/80" />
           <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
           <div className="w-3 h-3 rounded-full bg-primary/80" />
-          <span className="ml-2 font-terminal text-xs text-muted-foreground">nexus_terminal_v2.0</span>
+          <span className="ml-2 font-terminal text-xs text-muted-foreground"><span className="ml-2 font-terminal text-xs text-muted-foreground">fituni_terminal_v2.0</span></span>
         </div>
 
         {/* Terminal body */}

@@ -108,7 +108,7 @@ const PotentialSection = ({ onDiscover }: PotentialSectionProps) => {
         viewport={{ once: true }}
         className="flex items-center gap-3 mb-6"
       >
-        <div className="font-gaming text-lg neon-text tracking-wider">NEXUS</div>
+        <div className="font-gaming text-lg neon-text tracking-wider">FitUni</div>
       </motion.div>
 
       {/* Avatar */}
@@ -129,7 +129,7 @@ const PotentialSection = ({ onDiscover }: PotentialSectionProps) => {
         transition={{ delay: 0.3 }}
         className="text-center text-foreground/80 max-w-sm mb-8 text-sm md:text-base"
       >
-        Seu maior desafio é o foco. O <span className="neon-text font-bold">NEXUS</span> sabe exatamente o que você precisa.
+        Seu maior desafio é o foco. Seu maior desafio é o foco. O <span className="neon-text font-bold">FitUni</span> sabe exatamente o que você precisa. sabe exatamente o que você precisa.
       </motion.p>
 
       {/* Radar Chart */}
